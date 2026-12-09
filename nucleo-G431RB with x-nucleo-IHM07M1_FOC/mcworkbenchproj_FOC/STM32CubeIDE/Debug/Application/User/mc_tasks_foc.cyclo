@@ -1,0 +1,7 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_tasks_foc.c:393:13:FOC_Clear	1
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_tasks_foc.c:112:13:FOC_Init	1
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_tasks_foc.c:177:6:TSK_MF_StopProcessing	1
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_tasks_foc.c:427:13:FOC_InitAdditionalMethods	1
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_tasks_foc.c:450:13:FOC_CalcCurrRef	2
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_tasks_foc.c:196:13:TSK_MediumFrequencyTaskM1	21
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_tasks_foc.c:505:16:FOC_HighFrequencyTask	4

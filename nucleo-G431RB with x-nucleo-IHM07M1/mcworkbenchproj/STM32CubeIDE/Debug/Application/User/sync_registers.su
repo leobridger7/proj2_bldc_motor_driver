@@ -1,0 +1,5 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/sync_registers.c:32:9:RI_SetRegisterGlobal	4	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/sync_registers.c:166:9:RI_SetRegisterMotor1	8	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/sync_registers.c:379:9:RI_GetRegisterGlobal	8	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/sync_registers.c:524:11:RI_GetRegisterMotor1	16	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/sync_registers.c:822:9:RI_MovString	4	static

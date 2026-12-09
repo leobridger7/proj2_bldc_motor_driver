@@ -1,0 +1,2 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/MCSDK_v6.4.2-Full/MotorControl/MCSDK/MCLib/Any/Src/r_divider_bus_voltage_sensor.c:60:13:RVBS_Init	0	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/MCSDK_v6.4.2-Full/MotorControl/MCSDK/MCLib/Any/Src/r_divider_bus_voltage_sensor.c:82:17:RVBS_CalcAvVbus	4	static

@@ -1,0 +1,4 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/stm32g4xx_mc_it.c:72:6:ADC1_2_IRQHandler	0	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/stm32g4xx_mc_it.c:89:6:TIM2_IRQHandler	8	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/stm32g4xx_mc_it.c:141:6:TIM1_UP_TIM16_IRQHandler	0	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/stm32g4xx_mc_it.c:155:6:TIM1_BRK_TIM15_IRQHandler	8	static

@@ -1,0 +1,6 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mc_tasks_sixstep.c:326:13:SIX_STEP_Clear	16	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mc_tasks_sixstep.c:112:13:SIX_STEP_Init	8	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mc_tasks_sixstep.c:154:6:TSK_MF_StopProcessing	8	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mc_tasks_sixstep.c:169:13:TSK_MediumFrequencyTaskM1	16	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mc_tasks_sixstep.c:353:6:TSK_SpeedTIM_task	8	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mc_tasks_sixstep.c:374:13:SixStep_StepCommution	8	static

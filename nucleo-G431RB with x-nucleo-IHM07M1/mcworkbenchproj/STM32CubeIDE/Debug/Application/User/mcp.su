@@ -1,0 +1,4 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mcp.c:58:9:RI_SetRegCommandParser	72	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mcp.c:161:9:RI_GetRegCommandParser	56	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mcp.c:227:6:MCP_ReceivedPacket	24	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/mcp.c:393:9:MCP_RegisterCallBack	0	static

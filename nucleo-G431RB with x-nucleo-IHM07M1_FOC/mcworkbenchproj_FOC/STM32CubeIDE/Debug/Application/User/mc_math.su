@@ -1,0 +1,6 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_math.c:71:20:MCM_Clarke	16	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_math.c:312:24:MCM_Trig_Functions	8	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_math.c:143:13:MCM_Park	32	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_math.c:258:20:MCM_Rev_Park	32	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_math.c:356:16:MCM_Sqrt	0	static,ignoring_inline_asm
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/mc_math.c:391:17:MCM_floatToIntBit	8	static

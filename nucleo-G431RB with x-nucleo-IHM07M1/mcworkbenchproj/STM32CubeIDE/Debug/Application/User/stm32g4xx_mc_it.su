@@ -1,0 +1,2 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/stm32g4xx_mc_it.c:62:6:TIM2_IRQHandler	8	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/stm32g4xx_mc_it.c:130:6:TIM1_BRK_TIM15_IRQHandler	0	static

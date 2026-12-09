@@ -1,0 +1,6 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/hall_speed_pos_fdbk.c:100:13:HALL_Init	12	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/hall_speed_pos_fdbk.c:208:13:HALL_Clear	16	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/hall_speed_pos_fdbk.c:274:16:HALL_CalcElAngle	12	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/hall_speed_pos_fdbk.c:339:13:HALL_CalcAvrgMecSpeedUnit	16	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/hall_speed_pos_fdbk.c:429:14:HALL_TIMx_CC_IRQHandler	24	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/hall_speed_pos_fdbk.c:792:14:HALL_TIMx_UP_IRQHandler	16	static

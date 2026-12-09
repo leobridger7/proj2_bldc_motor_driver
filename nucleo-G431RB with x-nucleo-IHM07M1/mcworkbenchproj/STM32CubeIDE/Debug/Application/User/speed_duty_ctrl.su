@@ -1,0 +1,5 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/speed_duty_ctrl.c:52:13:SDC_Init	0	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/speed_duty_ctrl.c:85:13:SDC_Clear	8	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/speed_duty_ctrl.c:127:13:SDC_ExecRamp	4	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/speed_duty_ctrl.c:240:17:SDC_CalcSpeedReference	16	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1/mcworkbenchproj/Src/speed_duty_ctrl.c:333:13:SDC_StopSpeedRamp	0	static

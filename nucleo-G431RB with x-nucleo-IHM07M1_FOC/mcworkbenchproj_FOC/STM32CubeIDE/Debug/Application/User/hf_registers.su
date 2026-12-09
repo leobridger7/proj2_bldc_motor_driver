@@ -1,0 +1,2 @@
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/hf_registers.c:29:9:HF_GetIDSize	0	static
+C:/MyDev/proj2_bldc_motor_driver/nucleo-G431RB with x-nucleo-IHM07M1_FOC/mcworkbenchproj_FOC/Src/hf_registers.c:64:16:HF_GetPtrReg	0	static
